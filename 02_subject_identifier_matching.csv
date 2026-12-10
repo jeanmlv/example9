@@ -1,6 +1,0 @@
-cv_identifier,ard_unique_subjects,cv_unique_subjects,matched_subjects,cv_only_subjects,ard_only_subjects,cv_match_pct
-USUBJID,633,117,0,117,633,0.0
-subject_id,633,117,0,117,633,0.0
-patient,633,117,0,117,633,0.0
-USUBJID_raw,633,0,0,0,633,0.0
-USUBJID_deid,633,117,0,117,633,0.0
