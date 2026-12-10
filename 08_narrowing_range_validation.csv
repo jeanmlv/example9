@@ -1,0 +1,7 @@
+variable,expected_min,expected_max,non_missing,missing,non_numeric,valid_numeric,invalid_numeric,observed_min,observed_max
+PNarrow_ileum,0,3,160,40,0,160,0,0.0,3.0
+PNarrow_rcolon,0,3,191,9,0,191,0,0.0,3.0
+PNarrow_tcolon,0,3,195,5,0,195,0,0.0,3.0
+PNarrow_lcolon,0,3,199,1,0,199,0,0.0,1.0
+PNarrow_rectum,0,3,200,0,0,200,0,0.0,1.0
+PNarrow_total,0,15,200,0,0,200,0,0.0,5.0
