@@ -1,4 +1,0 @@
-key,total_records,complete_key_records,incomplete_key_records,unique_complete_keys,rows_in_repeated_keys,excess_duplicate_rows
-USUBJID,5913,5913,0,633,5667,5280
-USUBJID + AVISIT,5913,5659,254,5606,106,53
-USUBJID + AVISIT + AVISITN,5913,5638,275,5638,0,0
