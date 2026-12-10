@@ -1,7 +1,0 @@
-validation,total_records,evaluable_records,agreement,disagreement,not_evaluable,agreement_pct
-SESCD | complete segments,200,155,155,0,45,100.0
-PSUlcer | complete segments,200,155,155,0,45,100.0
-PUlcersurf | complete segments,200,155,155,0,45,100.0
-PAffsurf | complete segments,200,155,155,0,45,100.0
-PAffsurfarea | complete segments,200,155,155,0,45,100.0
-PNarrow | complete segments,200,155,155,0,45,100.0
