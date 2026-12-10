@@ -1,0 +1,13 @@
+validation,total_records,evaluable_records,agreement,disagreement,not_evaluable,agreement_pct
+ileum | PAffsurf,200,160,160,0,40,100.0
+ileum | PAffsurfarea,200,160,160,0,40,100.0
+rcolon | PAffsurf,200,191,191,0,9,100.0
+rcolon | PAffsurfarea,200,191,191,0,9,100.0
+tcolon | PAffsurf,200,195,195,0,5,100.0
+tcolon | PAffsurfarea,200,195,195,0,5,100.0
+lcolon | PAffsurf,200,199,199,0,1,100.0
+lcolon | PAffsurfarea,200,199,199,0,1,100.0
+rectum | PAffsurf,200,200,200,0,0,100.0
+rectum | PAffsurfarea,200,200,200,0,0,100.0
+total | PAffsurf,200,200,200,0,0,100.0
+total | PAffsurfarea,200,200,200,0,0,100.0
