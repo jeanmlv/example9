@@ -1,6 +1,0 @@
-cv_identifier,ard_patient_visit_keys,cv_patient_visit_keys,matched_keys,cv_only_keys,ard_only_keys,ard_duplicate_key_rows,cv_duplicate_key_rows,cv_match_pct
-USUBJID,5606,200,0,200,5606,106,0,0.0
-subject_id,5606,200,0,200,5606,106,0,0.0
-patient,5606,200,0,200,5606,106,0,0.0
-USUBJID_raw,5606,0,0,0,5606,106,0,0.0
-USUBJID_deid,5606,200,0,200,5606,106,0,0.0
