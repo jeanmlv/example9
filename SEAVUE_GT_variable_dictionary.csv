@@ -1,0 +1,96 @@
+﻿source_variable,mapped_variable,category,total_records,non_missing,missing,coverage_pct,unique_non_missing,source_file,mapping_status
+data_name,data_name,Identifier / traceability,200,200.0,0.0,100.0,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+USUBJID,USUBJID,Identifier / traceability,200,200.0,0.0,100.0,117.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+USUBJID_raw,USUBJID_raw,Identifier / traceability,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+USUBJID_deid,USUBJID_deid,Identifier / traceability,200,200.0,0.0,100.0,117.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+subject_id,subject_id,Identifier / traceability,200,200.0,0.0,100.0,117.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+patient,patient,Identifier / traceability,200,200.0,0.0,100.0,117.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+VISIT,VISIT,Identifier / traceability,200,200.0,0.0,100.0,3.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+VISIT_raw,VISIT_raw,Identifier / traceability,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+VISIT_deid,VISIT_deid,Identifier / traceability,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+event_id,event_id,Identifier / traceability,200,200.0,0.0,100.0,3.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+bag_id,bag_id,Identifier / traceability,200,200.0,0.0,100.0,200.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+bag_id_raw,bag_id_raw,Identifier / traceability,200,200.0,0.0,100.0,200.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+bag_id_deid,bag_id_deid,Identifier / traceability,200,200.0,0.0,100.0,200.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+FileName,FileName,Identifier / traceability,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+FileName_raw,FileName_raw,Identifier / traceability,200,200.0,0.0,100.0,200.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+Site_raw,Site_raw,Identifier / traceability,200,200.0,0.0,100.0,42.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+PNarrow_ileum,PNARRI,Presence of narrowing,200,160.0,40.0,80.0,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PNarrow_lcolon,PNARRLC,Presence of narrowing,200,199.0,1.0,99.5,2.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PNarrow_rcolon,PNARRRC,Presence of narrowing,200,191.0,9.0,95.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PNarrow_rectum,PNARRRE,Presence of narrowing,200,200.0,0.0,100.0,2.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PNarrow_tcolon,PNARRTC,Presence of narrowing,200,195.0,5.0,97.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PNarrow_total,PNARRTOT,Presence of narrowing,200,200.0,0.0,100.0,6.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PAffsurfarea_ileum,PAFSURI,Affected surface,200,160.0,40.0,80.0,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PAffsurfarea_lcolon,PAFSURLC,Affected surface,200,199.0,1.0,99.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PAffsurfarea_rcolon,PAFSURRC,Affected surface,200,191.0,9.0,95.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PAffsurfarea_rectum,PAFSURRE,Affected surface,200,200.0,0.0,100.0,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PAffsurfarea_tcolon,PAFSURTC,Affected surface,200,195.0,5.0,97.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PAffsurfarea_total,PAFSURTOT,Affected surface,200,200.0,0.0,100.0,13.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PSUlcer_ileum,PULCERI,Size of ulcers,200,160.0,40.0,80.0,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PSUlcer_lcolon,PULCERLC,Size of ulcers,200,199.0,1.0,99.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PSUlcer_rcolon,PULCERRC,Size of ulcers,200,191.0,9.0,95.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PSUlcer_rectum,PULCERRE,Size of ulcers,200,200.0,0.0,100.0,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PSUlcer_tcolon,PULCERTC,Size of ulcers,200,195.0,5.0,97.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PSUlcer_total,PULCERTOT,Size of ulcers,200,200.0,0.0,100.0,13.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PUlcersurf_ileum,PULSURI,Ulcerated surface,200,160.0,40.0,80.0,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PUlcersurf_lcolon,PULSURLC,Ulcerated surface,200,199.0,1.0,99.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PUlcersurf_rcolon,PULSURRC,Ulcerated surface,200,191.0,9.0,95.5,3.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PUlcersurf_rectum,PULSURRE,Ulcerated surface,200,200.0,0.0,100.0,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PUlcersurf_tcolon,PULSURTC,Ulcerated surface,200,195.0,5.0,97.5,4.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+PUlcersurf_total,PULSURTOT,Ulcerated surface,200,200.0,0.0,100.0,10.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+SESCD_ileum,SESILEUM,SES-CD,200,160.0,40.0,80.0,10.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+SESCD_lcolon,SESLCOL,SES-CD,200,199.0,1.0,99.5,9.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+SESCD_rcolon,SESRCOL,SES-CD,200,191.0,9.0,95.5,9.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+SESCD_rectum,SESRECT,SES-CD,200,200.0,0.0,100.0,9.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+SESCD_tcolon,SESTCOL,SES-CD,200,195.0,5.0,97.5,9.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+SESCD_total,SESTOT,SES-CD,200,200.0,0.0,100.0,27.0,sample_seavue_trident_360_train_val_samples.csv,PROVISIONAL_NAME_MAPPING
+CALPRO,CALPRO,Biomarker,200,156.0,44.0,78.0,129.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CRP,CRP,Biomarker,200,155.0,45.0,77.5,145.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDAIRAW,CDAIRAW,CDAI score,200,170.0,30.0,85.0,142.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDAIM,CDAIM,CDAI score,200,200.0,0.0,100.0,159.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDAIMI,CDAIMI,CDAI score,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+CDAIML,CDAIML,CDAI score,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+CDAIMNTF,CDAIMNTF,CDAI score,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+CDA201A,CDA201A,CDAI component,200,199.0,1.0,99.5,57.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA202A,CDA202A,CDAI component,200,199.0,1.0,99.5,22.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA203A,CDA203A,CDAI component,200,199.0,1.0,99.5,25.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA204A,CDA204A,CDAI component,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+CDA205A,CDA205A,CDAI component,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA206A,CDA206A,CDAI component,200,199.0,1.0,99.5,3.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA207A,CDA207A,CDAI component,200,172.0,28.0,86.0,22.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA208W,CDA208W,CDAI component,200,199.0,1.0,99.5,138.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA208D,CDA208D,CDAI component,200,200.0,0.0,100.0,48.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+CDA208ST,CDA208ST,CDAI component,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+PRO_2,PRO_2,Patient-reported outcome,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+PRO_2O,PRO_2O,Patient-reported outcome,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+PRO_2I1,PRO_2I1,Patient-reported outcome,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+PRO_3,PRO_3,Patient-reported outcome,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+PRO_3O,PRO_3O,Patient-reported outcome,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+AGE,AGE,Demographics,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+SEX,SEX,Demographics,200,200.0,0.0,100.0,2.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+RACE,RACE,Demographics,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+COUNTRY,COUNTRY,Demographics,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+ETHNIC,ETHNIC,Demographics,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+ARM,ARM,Treatment,200,200.0,0.0,100.0,2.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+TRT01P,TRT01P,Treatment,200,,,,,sample_seavue_trident_360_train_val_samples.csv,SOURCE_COLUMN_NOT_FOUND
+TRT01A,TRT01A,Treatment,200,200.0,0.0,100.0,2.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+ACTARM,ACTARM,Treatment,200,200.0,0.0,100.0,2.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+PRTRT,PRTRT,Treatment,200,200.0,0.0,100.0,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+DISDUR,DISDUR,Disease characteristics,200,200.0,0.0,100.0,116.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+NUMOPENF,NUMOPENF,Disease characteristics,200,17.0,183.0,8.5,5.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+MHILEUM,MHILEUM,Disease characteristics,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+MHPCOLON,MHPCOLON,Disease characteristics,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+MHPERANL,MHPERANL,Disease characteristics,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+REMIS,REMIS,Clinical remission,200,67.0,133.0,33.5,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+REMIS_M1,REMIS_M1,Clinical remission,200,50.0,150.0,25.0,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+REMIS_M2,REMIS_M2,Clinical remission,200,29.0,171.0,14.5,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+RESP,RESP,Clinical response,200,76.0,124.0,38.0,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+RESP_M1,RESP_M1,Clinical response,200,58.0,142.0,29.0,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+RESP_M2,RESP_M2,Clinical response,200,34.0,166.0,17.0,1.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+ENDREM,ENDREM,Endoscopic remission,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+ENDREM2,ENDREM2,Endoscopic remission,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+ENDRES,ENDRES,Endoscopic response,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+ENDRES2,ENDRES2,Endoscopic response,200,0.0,200.0,0.0,0.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+ANL02FL,ANL02FL,Analysis flag,200,200.0,0.0,100.0,2.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
+ANL04FL,ANL04FL,Analysis flag,200,200.0,0.0,100.0,2.0,sample_seavue_trident_360_train_val_samples.csv,ORIGINAL_NAME
