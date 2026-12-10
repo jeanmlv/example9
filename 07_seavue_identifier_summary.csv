@@ -1,0 +1,6 @@
+identifier,unique_pairs,unique_usubjid,unique_identifier,usubjid_to_multiple_identifiers,identifier_to_multiple_usubjid
+subject_id,117,117,117,0,0
+patient,117,117,117,0,0
+USUBJID,117,117,117,0,0
+USUBJID_raw,0,0,0,0,0
+USUBJID_deid,117,117,117,0,0
