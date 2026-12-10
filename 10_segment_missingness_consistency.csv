@@ -1,0 +1,6 @@
+segment,variables_evaluated,all_present,all_missing,mixed_missingness
+ileum,6,160,40,0
+rcolon,6,191,9,0
+tcolon,6,195,5,0
+lcolon,6,199,1,0
+rectum,6,200,0,0
